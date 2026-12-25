@@ -24,14 +24,38 @@ Right now: fast sites on the edge, honest interfaces, local-first software. Off 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://syncllm.dev"><img src="assets/syncllm.png" alt="SyncLLM"></a>
+      <p><b><a href="https://syncllm.dev">SyncLLM</a></b> · Shared memory and config for coding agents. A server that you host, and a CLI. Works with Claude Code, OpenCode and Pi.</p>
+      <a href="https://github.com/syncllm/syncllm"><img src="https://img.shields.io/github/stars/syncllm/syncllm?style=flat-square&labelColor=1a1511&color=ec7c0e&logo=github" alt="Stars"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://superhound.app"><img src="assets/superhound.png" alt="Superhound"></a>
+      <p><b><a href="https://superhound.app">Superhound</a></b> · A fast Spotlight alternative for Mac. Open apps and files, do quick math, search your clipboard history. Works offline.</p>
+      <a href="https://github.com/PGHQdev/Superhound"><img src="https://img.shields.io/github/stars/PGHQdev/Superhound?style=flat-square&labelColor=1a1511&color=ec7c0e&logo=github" alt="Stars"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://opentechcheck.com"><img src="assets/opentechcheck.png" alt="OpenTechCheck"></a>
       <p><b><a href="https://opentechcheck.com">OpenTechCheck</a></b> · See what any website is built with. Every detection shows the signal that produced it. Runs in your browser.</p>
       <a href="https://github.com/PGHQdev/OpenTechCheck"><img src="https://img.shields.io/github/stars/PGHQdev/OpenTechCheck?style=flat-square&labelColor=1a1511&color=ec7c0e&logo=github" alt="Stars"></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://flared.page"><img src="assets/flared.png" alt="Flared"></a>
+      <p><b><a href="https://flared.page">Flared</a></b> · Short links on your own domain, with click analytics and QR codes. Has an API, a CLI and an MCP server.</p>
+      <a href="https://github.com/FlaredLink/Flared"><img src="https://img.shields.io/github/stars/FlaredLink/Flared?style=flat-square&labelColor=1a1511&color=ec7c0e&logo=github" alt="Stars"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://musing.wiki"><img src="assets/musing-wiki.png" alt="Musing"></a>
       <p><b><a href="https://musing.wiki">Musing</a></b> · New-tab quotes matched to your AI conversations. Extracted locally, private by default.</p>
       <a href="https://github.com/PGHQdev/musing"><img src="https://img.shields.io/github/stars/PGHQdev/musing?style=flat-square&labelColor=1a1511&color=ec7c0e&logo=github" alt="Stars"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.hikarion.dev"><img src="assets/hikarionui.png" alt="HikarionUI"></a>
+      <p><b><a href="https://www.hikarion.dev">HikarionUI</a></b> · A CSS framework that styles plain HTML tags. Change about 20 variables to make your own theme.</p>
+      <a href="https://github.com/PGHQdev/HikarionUI"><img src="https://img.shields.io/github/stars/PGHQdev/HikarionUI?style=flat-square&labelColor=1a1511&color=ec7c0e&logo=github" alt="Stars"></a>
     </td>
   </tr>
   <tr>
