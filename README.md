@@ -82,18 +82,6 @@ Right now: fast sites on the edge, honest interfaces, local-first software. Off 
   <img src="https://skillicons.dev/icons?i=bun,cloudflare,postgres,sqlite,tailwind,docker,linux&perline=7" alt="Bun, Cloudflare, Postgres, SQLite, Tailwind, Docker, Linux">
 </p>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=PGHQdev&show_icons=true&include_all_commits=false&count_private=true&bg_color=f7f1e5&title_color=1a1511&text_color=423c37&icon_color=ec7c0e&ring_color=ec7c0e&border_color=1a1511&border_radius=2&disable_animations=true" alt="GitHub stats" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PGHQdev&layout=compact&langs_count=6&bg_color=f7f1e5&title_color=1a1511&text_color=423c37&border_color=1a1511&border_radius=2&disable_animations=true" alt="Top languages" height="170">
-</p>
-
-<img src="https://streak-stats.demolab.com?user=PGHQdev&background=f7f1e5&border=1a1511&stroke=1a1511&ring=ec7c0e&fire=ec7c0e&currStreakNum=1a1511&sideNums=1a1511&currStreakLabel=ec7c0e&sideLabels=423c37&dates=423c37&border_radius=2&disable_animations=true" alt="Contribution streak" height="170">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PGHQdev/PGHQdev/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/PGHQdev/PGHQdev/output/snake.svg" alt="Contribution graph, eaten by a snake" width="100%">
-</picture>
-
 ## 04 · Front door
 
 The door's always open. Hiring, collaboration, or just saying hi: knock at [pghq.dev](https://pghq.dev) or write to [hello@pghq.dev](mailto:hello@pghq.dev).
